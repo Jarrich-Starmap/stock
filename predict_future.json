@@ -1,15 +1,15 @@
 {
   "AU": {
-    "bullish": 8,
-    "bearish": 12
+    "bullish": 7,
+    "bearish": 15
   },
   "AG": {
-    "bullish": 7,
-    "bearish": 16
+    "bullish": 9,
+    "bearish": 9
   },
   "SC": {
-    "bullish": 7,
-    "bearish": 12
+    "bullish": 11,
+    "bearish": 8
   },
   "IC": {
     "bullish": 35,
