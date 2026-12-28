@@ -12,11 +12,11 @@
     "bearish": 16
   },
   "IC": {
-    "bullish": 21,
+    "bullish": 29,
     "bearish": 8
   },
   "IM": {
-    "bullish": 18,
-    "bearish": 1
+    "bullish": 29,
+    "bearish": 3
   }
 }
